@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+.env
+models/
+data/tickets.csv
+data/*.db

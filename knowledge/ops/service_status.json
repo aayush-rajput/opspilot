@@ -1,0 +1,19 @@
+{
+  "note": "SIMULATED data for the demo. Not connected to any real system.",
+  "as_of": "2026-12-01T09:30:00",
+  "services": [
+    {"service": "vpn_gateway", "location": "Pune", "status": "degraded", "detail": "Certificate expires in 2 days"},
+    {"service": "vpn_gateway", "location": "Noida", "status": "healthy", "detail": "Normal"},
+    {"service": "vpn_gateway", "location": "Hyderabad", "status": "healthy", "detail": "Normal"},
+    {"service": "vpn_gateway", "location": "Chennai", "status": "healthy", "detail": "Normal"},
+    {"service": "vpn_gateway", "location": "Mumbai", "status": "healthy", "detail": "Normal"},
+    {"service": "wifi_controller", "location": "Pune", "status": "healthy", "detail": "Normal"},
+    {"service": "wifi_controller", "location": "Noida", "status": "degraded", "detail": "Access point AP-3F offline"},
+    {"service": "branch_router", "location": "Mumbai", "status": "degraded", "detail": "Uplink at 95 percent usage"},
+    {"service": "identity_provider", "location": "all", "status": "healthy", "detail": "Normal"},
+    {"service": "device_management", "location": "all", "status": "healthy", "detail": "Normal"},
+    {"service": "billing_app", "location": "all", "status": "outage", "detail": "Login service failing since 08:50"},
+    {"service": "order_database", "location": "Hyderabad", "status": "degraded", "detail": "Connection count at 92 percent of limit"},
+    {"service": "backup_service", "location": "all", "status": "degraded", "detail": "Last nightly job failed"}
+  ]
+}

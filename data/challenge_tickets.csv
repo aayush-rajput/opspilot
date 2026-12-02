@@ -1,0 +1,41 @@
+text,category,priority
+"cant get on the vpn from home, i have a client demo by tomorrow",network,medium
+"No one in the Kolkata branch can get online. Entire branch is stuck.",network,high
+"net is crawling today, not urgent",network,low
+"150 employees lost connectivity after the switch change",network,critical
+"website of ours shows host not found for 12 people in sales",network,high
+"my wifi drops whenever i walk to the cafeteria, minor thing",network,low
+"hotspot works but office LAN doesnt, only me",network,low
+"Several users report very choppy calls over office network",network,medium
+"locked out of my login again, only me",access,low
+"our new intern still has no rights to the repo, needed by tomorrow",access,medium
+"someone got a phishing mail and entered the password, account may be compromised",access,high
+"OTP never shows up so i cant sign in. happened once yesterday, no rush",access,low
+"25 users in accounts get access denied on the payroll folder",access,high
+"login service is down and customers cannot sign in",access,critical
+"some colleagues keep getting asked to change password",access,medium
+"pls give me read permission for the audit share whenever you can",access,low
+"my laptop wont switch on and i have a deadline",hardware,medium
+"all-in-one printer on 2nd floor is eating paper, whole floor depends on it",hardware,high
+"the fan in my notebook sounds like a drill, no rush",hardware,low
+"screen flickers intermittently on my desktop",hardware,medium
+"30 people cannot use the meeting room display",hardware,high
+"spacebar is stuck, only my keyboard",hardware,low
+"docking units dead for a few people after the power cut",hardware,medium
+"charger smells burnt, just me",hardware,low
+"excel quits every time i paste a pivot, deadline today",software,medium
+"billing application is down for all users",software,critical
+"mail app not updating inbox, only me",software,low
+"virus warning popped up after installing a free converter",software,high
+"60 agents see a white screen in the CRM tool",software,high
+"can you install the diagram editor when you are free",software,low
+"several people say the leave portal app keeps logging them out",software,medium
+"zoom add-in missing from calendar, minor",software,low
+"production database is down, orders failing",database,critical
+"the monthly SQL report is slow, not urgent",database,low
+"backup failed last night, we have a workaround for now",database,medium
+"customers cannot place orders, db connections maxed out",database,critical
+"tablespace nearly full on the test db, please check before end of week",database,medium
+"our team is blocked because the schema is locked",database,high
+"500 users getting query timeout errors",database,critical
+"replica lag keeps climbing on the analytics db",database,medium

@@ -1,0 +1,14 @@
+{
+  "note": "SIMULATED events for the demo. The clock is the latest timestamp below.",
+  "events": [
+    {"system": "vpn_gateway", "location": "Pune", "time": "2026-12-01T08:55:00", "signal": "certificate validation failures", "count": 41},
+    {"system": "vpn_gateway", "location": "Pune", "time": "2026-12-01T09:20:00", "signal": "certificate validation failures", "count": 63},
+    {"system": "vpn_gateway", "location": "Noida", "time": "2026-12-01T09:10:00", "signal": "tunnel renegotiations", "count": 2},
+    {"system": "wifi_controller", "location": "Noida", "time": "2026-11-30T16:00:00", "signal": "access point offline", "count": 1},
+    {"system": "billing_app", "location": "all", "time": "2026-12-01T08:50:00", "signal": "login errors", "count": 310},
+    {"system": "billing_app", "location": "all", "time": "2026-12-01T09:25:00", "signal": "login errors", "count": 522},
+    {"system": "order_database", "location": "Hyderabad", "time": "2026-12-01T09:15:00", "signal": "connection limit warnings", "count": 17},
+    {"system": "backup_service", "location": "all", "time": "2026-12-01T02:10:00", "signal": "job failed: storage full", "count": 1},
+    {"system": "branch_router", "location": "Mumbai", "time": "2026-12-01T09:00:00", "signal": "uplink saturation", "count": 8}
+  ]
+}

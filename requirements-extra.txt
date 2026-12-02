@@ -1,0 +1,5 @@
+# Optional. Not needed for the tests or the default demo.
+sentence-transformers      # better embeddings: OPSPILOT_EMBEDDER=sentence-transformers:all-MiniLM-L6-v2 (UNTESTED here)
+mlflow                     # experiment tracking: OPSPILOT_MLFLOW=1 python -m app.classifier
+evidently==0.7.23          # richer drift reports (not wired into the API)
+psycopg[binary]            # PostgreSQL driver for DATABASE_URL=postgresql+psycopg://...

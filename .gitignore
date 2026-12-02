@@ -6,3 +6,9 @@ venv/
 models/
 data/tickets.csv
 data/*.db
+data/tickets_clean.csv
+data/tickets_quarantine.csv
+mlruns/
+mlflow.db
+.ruff_cache/
+*.egg-info/

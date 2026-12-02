@@ -1,0 +1,316 @@
+{
+  "gold_queries": {
+    "positive": 35,
+    "no_answer": 8
+  },
+  "k": 3,
+  "embedder": "spacy:en_core_web_md",
+  "reranker": "lexical-coverage",
+  "environment": {
+    "python": "3.13.18",
+    "machine": "x86_64",
+    "cpus": 2
+  },
+  "results": [
+    {
+      "config": "BM25 only",
+      "mode": "bm25",
+      "chunks": 70,
+      "recall_at_3": 0.867,
+      "precision_at_3": 0.59,
+      "mrr": 0.937,
+      "recall_by_kind": {
+        "lexical": 1.0,
+        "paraphrase": 0.754
+      },
+      "wrongly_abstained": "4/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 0.4,
+      "latency_ms_p95": 0.6,
+      "failures": [
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "database_operations#connection-pool-exhausted",
+            "INC-0029",
+            "database_operations#query-timeouts"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "INC-0013",
+            "hardware_devices#laptop-battery-drains-fast",
+            "hardware_devices#printer-paper-jam"
+          ]
+        }
+      ]
+    },
+    {
+      "config": "Vector only",
+      "mode": "vector",
+      "chunks": 70,
+      "recall_at_3": 0.624,
+      "precision_at_3": 0.429,
+      "mrr": 0.742,
+      "recall_by_kind": {
+        "lexical": 0.781,
+        "paraphrase": 0.491
+      },
+      "wrongly_abstained": "11/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 1.8,
+      "latency_ms_p95": 2.3,
+      "failures": [
+        {
+          "query": "whole branch lost the tunnel to head office but other cities are fine",
+          "expected": [
+            "INC-0002",
+            "network_vpn#vpn-not-connecting-from-one-office"
+          ],
+          "got": [
+            "INC-0005",
+            "software_apps#outlook-crashes-opening-attachments",
+            "INC-0013"
+          ]
+        },
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "network_connectivity#wifi-keeps-disconnecting",
+            "network_connectivity#slow-internet-at-a-branch",
+            "INC-0006"
+          ]
+        },
+        {
+          "query": "connected to VPN yet file shares crawl",
+          "expected": [
+            "INC-0004",
+            "network_vpn#vpn-slow-after-connecting"
+          ],
+          "got": [
+            "software_apps#software-installation-error",
+            "hardware_devices#keyboard-or-usb-not-responding",
+            "software_apps#excel-freezes-on-save"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "software_apps#excel-freezes-on-save",
+            "software_apps#antivirus-blocks-a-tool",
+            "database_operations#disk-space-almost-full"
+          ]
+        },
+        {
+          "query": "queries are timing out in the orders system",
+          "expected": [
+            "INC-0028",
+            "database_operations#query-timeouts"
+          ],
+          "got": [
+            "access_accounts#removing-access-for-leavers",
+            "access_accounts#single-sign-on-redirect-loop",
+            "access_accounts#locked-account"
+          ]
+        },
+        {
+          "query": "reporting copy of the database is falling behind the main one",
+          "expected": [
+            "INC-0032",
+            "database_operations#replication-lag"
+          ],
+          "got": [
+            "database_operations#disk-space-almost-full",
+            "software_apps#excel-freezes-on-save",
+            "INC-0025"
+          ]
+        }
+      ]
+    },
+    {
+      "config": "Hybrid (RRF)",
+      "mode": "hybrid",
+      "chunks": 70,
+      "recall_at_3": 0.819,
+      "precision_at_3": 0.562,
+      "mrr": 0.903,
+      "recall_by_kind": {
+        "lexical": 0.906,
+        "paraphrase": 0.746
+      },
+      "wrongly_abstained": "4/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 1.9,
+      "latency_ms_p95": 2.4,
+      "failures": [
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "database_operations#connection-pool-exhausted",
+            "INC-0029",
+            "network_connectivity#wifi-keeps-disconnecting"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "software_apps#excel-freezes-on-save",
+            "software_apps#antivirus-blocks-a-tool",
+            "INC-0025"
+          ]
+        }
+      ]
+    },
+    {
+      "config": "Hybrid + reranker",
+      "mode": "hybrid_rerank",
+      "chunks": 70,
+      "recall_at_3": 0.867,
+      "precision_at_3": 0.59,
+      "mrr": 0.922,
+      "recall_by_kind": {
+        "lexical": 1.0,
+        "paraphrase": 0.754
+      },
+      "wrongly_abstained": "4/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 2.5,
+      "latency_ms_p95": 3.0,
+      "failures": [
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "database_operations#connection-pool-exhausted",
+            "INC-0029",
+            "hardware_devices#laptop-battery-drains-fast"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "INC-0013",
+            "hardware_devices#laptop-battery-drains-fast",
+            "hardware_devices#printer-paper-jam"
+          ]
+        }
+      ]
+    },
+    {
+      "config": "Hybrid + reranker, chunks 300/50",
+      "mode": "hybrid_rerank",
+      "chunks": 101,
+      "recall_at_3": 0.867,
+      "precision_at_3": 0.59,
+      "mrr": 0.925,
+      "recall_by_kind": {
+        "lexical": 1.0,
+        "paraphrase": 0.754
+      },
+      "wrongly_abstained": "4/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 2.6,
+      "latency_ms_p95": 3.0,
+      "failures": [
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "database_operations#query-timeouts",
+            "database_operations#connection-pool-exhausted",
+            "INC-0029"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "INC-0013",
+            "hardware_devices#laptop-battery-drains-fast",
+            "hardware_devices#printer-paper-jam"
+          ]
+        }
+      ]
+    },
+    {
+      "config": "Hybrid + reranker, chunks 200/40",
+      "mode": "hybrid_rerank",
+      "chunks": 128,
+      "recall_at_3": 0.867,
+      "precision_at_3": 0.59,
+      "mrr": 0.939,
+      "recall_by_kind": {
+        "lexical": 1.0,
+        "paraphrase": 0.754
+      },
+      "wrongly_abstained": "4/35",
+      "correctly_abstained": "8/8",
+      "latency_ms_p50": 2.8,
+      "latency_ms_p95": 3.2,
+      "failures": [
+        {
+          "query": "secure connection keeps cutting out every eight hours",
+          "expected": [
+            "INC-0003",
+            "network_vpn#vpn-tunnel-drops-every-few-minutes"
+          ],
+          "got": [
+            "database_operations#query-timeouts",
+            "INC-0029",
+            "database_operations#connection-pool-exhausted"
+          ]
+        },
+        {
+          "query": "email program shuts down when I open a file attached to a message",
+          "expected": [
+            "INC-0022",
+            "software_apps#outlook-crashes-opening-attachments"
+          ],
+          "got": [
+            "INC-0013",
+            "hardware_devices#laptop-battery-drains-fast",
+            "hardware_devices#printer-paper-jam"
+          ]
+        }
+      ]
+    }
+  ]
+}

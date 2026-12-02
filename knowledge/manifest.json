@@ -1,0 +1,9 @@
+{
+  "network_vpn.md": {"version": "2", "status": "active", "updated": "2026-10-01", "access": "internal"},
+  "network_vpn_legacy.md": {"version": "1", "status": "deprecated", "updated": "2025-01-15", "access": "internal"},
+  "network_connectivity.md": {"version": "1", "status": "active", "updated": "2026-09-12", "access": "internal"},
+  "access_accounts.md": {"version": "1", "status": "active", "updated": "2026-09-20", "access": "internal"},
+  "hardware_devices.md": {"version": "1", "status": "active", "updated": "2026-08-30", "access": "internal"},
+  "software_apps.md": {"version": "1", "status": "active", "updated": "2026-08-30", "access": "internal"},
+  "database_operations.md": {"version": "1", "status": "active", "updated": "2026-10-10", "access": "internal"}
+}

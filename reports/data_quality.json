@@ -1,0 +1,20 @@
+{
+  "input_rows": 1600,
+  "rejected_rows": 0,
+  "rejection_reasons": {},
+  "duplicates_removed": 39,
+  "clean_rows": 1561,
+  "rows_per_split": {
+    "train": 973,
+    "test": 295,
+    "validation": 293
+  },
+  "rows_per_category": {
+    "access": 315,
+    "network": 312,
+    "database": 312,
+    "hardware": 311,
+    "software": 311
+  },
+  "fingerprint": "8908a8b5c3ef7c38"
+}

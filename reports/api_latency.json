@@ -1,0 +1,6 @@
+{
+  "requests": 40,
+  "p50_ms": 31.0,
+  "p95_ms": 42.5,
+  "note": "single process, in-process client, SQLite, spaCy embedder, no LLM; your machine will differ"
+}

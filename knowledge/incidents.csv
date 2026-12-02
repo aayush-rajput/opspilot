@@ -1,0 +1,37 @@
+incident_id,text,category,site,resolution,runbook_source
+INC-0001,Remote users at the Pune office see a certificate warning when starting the VPN,network,Pune,Gateway certificate had expired. It was renewed through the change process and the VPN service was restarted in the approved window.,network_vpn#gateway-certificate-error
+INC-0002,VPN is down at the Noida branch but Pune and Mumbai are fine,network,Noida,The branch router clock was 9 minutes ahead. After fixing the time source the tunnel came back.,network_vpn#vpn-not-connecting-from-one-office
+INC-0003,VPN disconnects every 8 hours for users working from home,network,Hyderabad,Rekey lifetime on the client did not match the gateway. Settings were aligned.,network_vpn#vpn-tunnel-drops-every-few-minutes
+INC-0004,Everything is slow once connected to VPN but fast without it,network,Chennai,Large transfers stalled because of MTU. The client MTU was lowered to 1400.,network_vpn#vpn-slow-after-connecting
+INC-0005,Internet at the Mumbai branch is crawling since morning,network,Mumbai,A backup job was saturating the link. It was moved to the night window.,network_connectivity#slow-internet-at-a-branch
+INC-0006,Wifi on the third floor drops every few minutes,network,Pune,One access point was overloaded with clients. Clients were rebalanced and its firmware was updated.,network_connectivity#wifi-keeps-disconnecting
+INC-0007,Cannot open the intranet by name but the IP address works,network,Noida,Laptops were using a public DNS server. Company DNS was restored through policy.,network_connectivity#dns-lookup-failure
+INC-0008,Users see a block page when opening a vendor website,network,Hyderabad,The site was wrongly categorised. The security team approved an exception.,network_connectivity#proxy-blocks-pages
+INC-0009,Calls between Chennai and Mumbai keep breaking up,network,Chennai,Interface errors on a router. The carrier replaced a faulty line card.,network_connectivity#packet-loss-between-sites
+INC-0010,Account locked again and again every morning,access,Pune,An old phone with the previous password kept retrying. The saved password was removed.,access_accounts#locked-account
+INC-0011,I forgot my password and the reset page is not working for me,access,Noida,The user was not enrolled in self-service. Identity was verified and the password was reset by the help desk.,access_accounts#forgotten-password
+INC-0012,Authenticator codes are rejected as invalid,access,Mumbai,The phone clock was set manually and was off by 3 minutes. Automatic time was enabled.,access_accounts#mfa-code-not-arriving
+INC-0013,New joiner cannot open the finance shared drive,access,Hyderabad,Manager approval was attached and the user was added to the finance group.,access_accounts#missing-permission-or-group-access
+INC-0014,Browser keeps redirecting between the HR portal and the login screen,access,Chennai,Stale cookies. Clearing them fixed it.,access_accounts#single-sign-on-redirect-loop
+INC-0015,Please remove all access for a contractor who left yesterday,access,Pune,Account was disabled and groups removed after HR confirmed the request.,access_accounts#removing-access-for-leavers
+INC-0016,Laptop battery lasts forty minutes,hardware,Noida,Battery health was 41 percent. A replacement battery was issued.,hardware_devices#laptop-battery-drains-fast
+INC-0017,Printer on the second floor shows a paper jam but nothing is visible,hardware,Mumbai,A torn scrap was behind the rear panel. It was removed and a test page printed.,hardware_devices#printer-paper-jam
+INC-0018,External screen stays black after docking,hardware,Hyderabad,The dock firmware was outdated. Updating it fixed the display.,hardware_devices#monitor-black-after-docking
+INC-0019,Laptop fan is loud and the keyboard is very hot,hardware,Chennai,Vents were clogged with dust. They were cleaned by the hardware desk.,hardware_devices#laptop-overheating
+INC-0020,Some keyboard keys do not respond,hardware,Pune,Keyboard was physically damaged and was replaced.,hardware_devices#keyboard-or-usb-not-responding
+INC-0021,Laptop does not switch on at all,hardware,Noida,The charger was faulty. A new charger and a loan laptop were issued.,hardware_devices#laptop-will-not-power-on
+INC-0022,Outlook closes when I open an invoice attachment,software,Mumbai,A PDF preview add-in crashed Outlook. It was disabled.,software_apps#outlook-crashes-opening-attachments
+INC-0023,Colleagues cannot hear me on Teams,software,Hyderabad,Microphone permission was off after an operating system update. It was enabled.,software_apps#teams-microphone-not-detected
+INC-0024,Update fails with error code 0x80070005,software,Chennai,The disk was almost full. Space was freed and the update was retried.,software_apps#software-installation-error
+INC-0025,Excel stops responding every time I save the budget file,software,Pune,The file was on a synced folder. A local copy saved normally and the sync client was updated.,software_apps#excel-freezes-on-save
+INC-0026,Design tool says my licence expired,software,Noida,The licence was unassigned after a renewal. It was assigned again.,software_apps#application-licence-expired
+INC-0027,Reporting tool is quarantined by antivirus,software,Mumbai,Security confirmed the tool was genuine and added an exclusion for its file hash.,software_apps#antivirus-blocks-a-tool
+INC-0028,Orders page times out when many users search,database,Hyderabad,A missing index caused full scans. The index was added in the next change window.,database_operations#query-timeouts
+INC-0029,Order service says no connections available,database,Chennai,A job opened connections without closing them. The code was fixed and the pool recovered.,database_operations#connection-pool-exhausted
+INC-0030,Database volume is at ninety five percent,database,Pune,Old logs were archived and the storage was extended through a change.,database_operations#disk-space-almost-full
+INC-0031,Nightly backup of the customer database failed,database,Noida,Backup storage was full. Space was cleared and the backup re-ran successfully.,database_operations#backup-job-failed
+INC-0032,Reporting replica is thirty minutes behind and growing,database,Mumbai,A long batch job on the primary was the cause. It was rescheduled.,database_operations#replication-lag
+INC-0033,Application errors say deadlock detected when updating stock,database,Hyderabad,Two services updated tables in a different order. Order was made consistent.,database_operations#deadlock-errors
+INC-0034,VPN certificate warning for all remote users in Chennai,network,Chennai,Certificate expiry again. A renewal reminder was added.,network_vpn#gateway-certificate-error
+INC-0035,Account locked after returning from leave,access,Mumbai,Several old devices were retrying a stale password. They were signed out.,access_accounts#locked-account
+INC-0036,Scheduled backup report is empty and the job shows failed,database,Chennai,Backup credentials had expired and were rotated through the change process.,database_operations#backup-job-failed

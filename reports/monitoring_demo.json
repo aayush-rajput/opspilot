@@ -1,0 +1,27 @@
+{
+  "normal_traffic": {
+    "category": {
+      "status": "stable",
+      "psi": 0.0779,
+      "samples": 40
+    },
+    "confidence": {
+      "status": "alert",
+      "psi": 0.5819,
+      "samples": 40
+    }
+  },
+  "simulated_network_outage": {
+    "category": {
+      "status": "alert",
+      "psi": 7.3747,
+      "samples": 40
+    },
+    "confidence": {
+      "status": "alert",
+      "psi": 0.5771,
+      "samples": 40
+    }
+  },
+  "note": "Simulated traffic; the challenge set uses unseen phrasings, so a confidence alert on normal traffic is expected and shows the detector working, not a production fault. Simulated traffic. PSI thresholds: <0.1 stable, 0.1-0.25 watch, >=0.25 alert."
+}

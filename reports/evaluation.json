@@ -1,0 +1,402 @@
+{
+  "selected": {
+    "model": "char TF-IDF + logistic regression",
+    "setting": "C=8.0",
+    "review_threshold": 0.9
+  },
+  "candidates": [
+    {
+      "model": "majority baseline",
+      "setting": "-",
+      "validation_macro_f1": 0.065,
+      "train_seconds": 0.057
+    },
+    {
+      "model": "word TF-IDF + logistic regression",
+      "setting": "C=0.5",
+      "validation_macro_f1": 0.327,
+      "train_seconds": 0.055
+    },
+    {
+      "model": "char TF-IDF + logistic regression",
+      "setting": "C=0.5",
+      "validation_macro_f1": 0.535,
+      "train_seconds": 0.185
+    },
+    {
+      "model": "word TF-IDF + logistic regression",
+      "setting": "C=2.0",
+      "validation_macro_f1": 0.327,
+      "train_seconds": 0.056
+    },
+    {
+      "model": "char TF-IDF + logistic regression",
+      "setting": "C=2.0",
+      "validation_macro_f1": 0.536,
+      "train_seconds": 0.194
+    },
+    {
+      "model": "word TF-IDF + logistic regression",
+      "setting": "C=8.0",
+      "validation_macro_f1": 0.34,
+      "train_seconds": 0.051
+    },
+    {
+      "model": "char TF-IDF + logistic regression",
+      "setting": "C=8.0",
+      "validation_macro_f1": 0.548,
+      "train_seconds": 0.215
+    },
+    {
+      "model": "word TF-IDF + linear SVM",
+      "setting": "C=0.1",
+      "validation_macro_f1": 0.349,
+      "train_seconds": 0.15
+    },
+    {
+      "model": "word TF-IDF + linear SVM",
+      "setting": "C=0.5",
+      "validation_macro_f1": 0.358,
+      "train_seconds": 0.203
+    },
+    {
+      "model": "word TF-IDF + linear SVM",
+      "setting": "C=2.0",
+      "validation_macro_f1": 0.35,
+      "train_seconds": 0.22
+    }
+  ],
+  "threshold_table_validation": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.573
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.901,
+      "accuracy": 0.564
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.625,
+      "accuracy": 0.497
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.485,
+      "accuracy": 0.599
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.328,
+      "accuracy": 0.729
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.126,
+      "accuracy": 0.784
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.065,
+      "accuracy": 0.789
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accuracy": null
+    }
+  ],
+  "test": {
+    "rows": 295,
+    "accuracy": 0.536,
+    "macro_f1": 0.495,
+    "per_class": {
+      "access": {
+        "precision": 0.5061728395061729,
+        "recall": 0.6833333333333333,
+        "f1-score": 0.5815602836879432,
+        "support": 60.0
+      },
+      "database": {
+        "precision": 0.6779661016949152,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6722689075630253,
+        "support": 60.0
+      },
+      "hardware": {
+        "precision": 0.5846153846153846,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6229508196721312,
+        "support": 57.0
+      },
+      "network": {
+        "precision": 0.5492957746478874,
+        "recall": 0.6610169491525424,
+        "f1-score": 0.6,
+        "support": 59.0
+      },
+      "software": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 59.0
+      },
+      "accuracy": 0.535593220338983,
+      "macro avg": {
+        "precision": 0.46361002009287205,
+        "recall": 0.5355367231638418,
+        "f1-score": 0.4953560021846199,
+        "support": 295.0
+      },
+      "weighted avg": {
+        "precision": 0.46366055626904257,
+        "recall": 0.535593220338983,
+        "f1-score": 0.4953828752419308,
+        "support": 295.0
+      }
+    },
+    "labels": [
+      "access",
+      "database",
+      "hardware",
+      "network",
+      "software"
+    ],
+    "confusion_matrix": [
+      [
+        41,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        20,
+        40,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        38,
+        0,
+        19
+      ],
+      [
+        10,
+        0,
+        10,
+        39,
+        0
+      ],
+      [
+        10,
+        0,
+        17,
+        32,
+        0
+      ]
+    ],
+    "calibration_error": 0.132,
+    "errors": [
+      {
+        "text": "Hi team, Chat app shows messages very late. 40 users are affected.",
+        "actual": "software",
+        "predicted": "network"
+      },
+      {
+        "text": "Please help. Records are missing after the data migration job at Hyderabad. 40 users are affected.",
+        "actual": "database",
+        "predicted": "access"
+      },
+      {
+        "text": "Hi team, Machine does not power on at all at Chennai. A few colleagues have the same problem.",
+        "actual": "hardware",
+        "predicted": "software"
+      },
+      {
+        "text": "Proxy is not letting pages load at Chennai.",
+        "actual": "network",
+        "predicted": "hardware"
+      },
+      {
+        "text": "Hello, Request to join the security group for reports at Hyderabad.",
+        "actual": "access",
+        "predicted": "database"
+      },
+      {
+        "text": "Request to join the security group for reports at Hyderabad. Not urgent.",
+        "actual": "access",
+        "predicted": "database"
+      },
+      {
+        "text": "Hi team, Records are missing after the data migration job at Chennai. Please check soon.",
+        "actual": "database",
+        "predicted": "access"
+      },
+      {
+        "text": "Proxy is not letting pages load at Pune. The whole team is blocked.",
+        "actual": "network",
+        "predicted": "access"
+      },
+      {
+        "text": "Hi team, Request to join the security group for reports at Hyderabad. 40 users are affected.",
+        "actual": "access",
+        "predicted": "database"
+      },
+      {
+        "text": "Please help. Request to join the security group for reports at Noida. It happens several times a day.",
+        "actual": "access",
+        "predicted": "database"
+      }
+    ]
+  },
+  "challenge": {
+    "rows": 40,
+    "accuracy": 0.825,
+    "macro_f1": 0.82,
+    "per_class": {
+      "access": {
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "database": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "hardware": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "network": {
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "f1-score": 0.8421052631578947,
+        "support": 8.0
+      },
+      "software": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1-score": 0.7692307692307693,
+        "support": 8.0
+      },
+      "accuracy": 0.825,
+      "macro avg": {
+        "precision": 0.8483116883116883,
+        "recall": 0.825,
+        "f1-score": 0.8200449842555105,
+        "support": 40.0
+      },
+      "weighted avg": {
+        "precision": 0.8483116883116883,
+        "recall": 0.825,
+        "f1-score": 0.8200449842555105,
+        "support": 40.0
+      }
+    },
+    "labels": [
+      "access",
+      "database",
+      "hardware",
+      "network",
+      "software"
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        5
+      ]
+    ],
+    "calibration_error": 0.171,
+    "errors": [
+      {
+        "text": "our new intern still has no rights to the repo, needed by tomorrow",
+        "actual": "access",
+        "predicted": "network"
+      },
+      {
+        "text": "OTP never shows up so i cant sign in. happened once yesterday, no rush",
+        "actual": "access",
+        "predicted": "network"
+      },
+      {
+        "text": "login service is down and customers cannot sign in",
+        "actual": "access",
+        "predicted": "database"
+      },
+      {
+        "text": "30 people cannot use the meeting room display",
+        "actual": "hardware",
+        "predicted": "network"
+      },
+      {
+        "text": "mail app not updating inbox, only me",
+        "actual": "software",
+        "predicted": "database"
+      },
+      {
+        "text": "several people say the leave portal app keeps logging them out",
+        "actual": "software",
+        "predicted": "access"
+      },
+      {
+        "text": "zoom add-in missing from calendar, minor",
+        "actual": "software",
+        "predicted": "access"
+      }
+    ]
+  },
+  "latency_ms": {
+    "p50": 0.9,
+    "p95": 1.33
+  },
+  "environment": {
+    "python": "3.13.3",
+    "sklearn": "1.9.1",
+    "seed": 42
+  },
+  "version": "20261202-233355",
+  "model_size_kb": 170.8,
+  "fingerprint": "8908a8b5c3ef7c38"
+}

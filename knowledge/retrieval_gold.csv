@@ -1,0 +1,44 @@
+query,relevant,kind
+users see an expired certificate message when they start the VPN,network_vpn#gateway-certificate-error;INC-0001,lexical
+whole branch lost the tunnel to head office but other cities are fine,network_vpn#vpn-not-connecting-from-one-office;INC-0002,paraphrase
+secure connection keeps cutting out every eight hours,network_vpn#vpn-tunnel-drops-every-few-minutes;INC-0003,paraphrase
+connected to VPN yet file shares crawl,network_vpn#vpn-slow-after-connecting;INC-0004,lexical
+branch internet is really slow and the link looks saturated,network_connectivity#slow-internet-at-a-branch;INC-0005,lexical
+wireless on one floor disconnects every few minutes,network_connectivity#wifi-keeps-disconnecting;INC-0006,lexical
+intranet works by IP address but not by name,network_connectivity#dns-lookup-failure;INC-0007,lexical
+vendor website shows a block page,network_connectivity#proxy-blocks-pages;INC-0008,lexical
+voice calls between two sites break up and ping loses packets,network_connectivity#packet-loss-between-sites;INC-0009,paraphrase
+cannot sign in after too many wrong passwords,access_accounts#locked-account;INC-0010,paraphrase
+i do not remember my password,access_accounts#forgotten-password;INC-0011,paraphrase
+text message with the sign in code never reaches my phone,access_accounts#mfa-code-not-arriving,paraphrase
+new employee needs access to a shared folder,access_accounts#missing-permission-or-group-access;INC-0013,lexical
+browser keeps bouncing between the app and the login page,access_accounts#single-sign-on-redirect-loop;INC-0014,paraphrase
+employee left the company and access must be removed,access_accounts#removing-access-for-leavers;INC-0015,lexical
+laptop runs out of charge within an hour,hardware_devices#laptop-battery-drains-fast;INC-0016,paraphrase
+paper is stuck in the printer,hardware_devices#printer-paper-jam;INC-0017,paraphrase
+second screen shows nothing when plugged into the dock,hardware_devices#monitor-black-after-docking;INC-0018,paraphrase
+notebook gets very hot and the fan is noisy,hardware_devices#laptop-overheating;INC-0019,paraphrase
+some keys on my keyboard do nothing,hardware_devices#keyboard-or-usb-not-responding;INC-0020,lexical
+computer shows no sign of life when I press the power button,hardware_devices#laptop-will-not-power-on;INC-0021,paraphrase
+email program shuts down when I open a file attached to a message,software_apps#outlook-crashes-opening-attachments;INC-0022,paraphrase
+people on the call cannot hear me,software_apps#teams-microphone-not-detected;INC-0023,paraphrase
+installer stops with an error code,software_apps#software-installation-error;INC-0024,lexical
+spreadsheet hangs when I save it,software_apps#excel-freezes-on-save;INC-0025,paraphrase
+program says the product licence has expired,software_apps#application-licence-expired;INC-0026,lexical
+security software quarantined a tool we need for work,software_apps#antivirus-blocks-a-tool;INC-0027,paraphrase
+queries are timing out in the orders system,database_operations#query-timeouts;INC-0028,lexical
+application reports no free connections to the database,database_operations#connection-pool-exhausted;INC-0029,paraphrase
+database volume is nearly full,database_operations#disk-space-almost-full;INC-0030,lexical
+last night's backup did not finish,database_operations#backup-job-failed;INC-0031;INC-0036,paraphrase
+reporting copy of the database is falling behind the main one,database_operations#replication-lag;INC-0032,paraphrase
+deadlock detected while updating the same rows,database_operations#deadlock-errors;INC-0033,lexical
+VPN certificate expired for remote users,network_vpn#gateway-certificate-error;INC-0001;INC-0034,lexical
+account is locked again,access_accounts#locked-account;INC-0010;INC-0035,lexical
+what is on the cafeteria lunch menu today,,no_answer
+how do I book annual leave,,no_answer
+which cricket team won the match yesterday,,no_answer
+what is the dress code for client meetings,,no_answer
+please recommend a good restaurant near the office,,no_answer
+how many days of paid leave do employees get,,no_answer
+when is the next company holiday,,no_answer
+what is the weather forecast for tomorrow,,no_answer
